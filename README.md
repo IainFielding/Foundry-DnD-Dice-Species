@@ -88,8 +88,8 @@ Every set has a d2, d4, d6, d8, d10, d12, d20, d100, a Fate die (`/roll 1df`) an
   </tr>
   <tr>
     <td align="center" valign="top" width="200">
-      <img src="docs/moving/warforgedkin.webp" width="190" alt="Warforged (Species) d20"><br>
-      <b>Warforged (Species)</b><br>Living roots under steel plates
+      <img src="docs/moving/warforgedkin.webp" width="190" alt="Warforged d20"><br>
+      <b>Warforged</b><br>Living roots under steel plates
     </td>
   </tr>
 </table>
@@ -175,8 +175,6 @@ Every set has a d2, d4, d6, d8, d10, d12, d20, d100, a Fate die (`/roll 1df`) an
     </td>
   </tr>
 </table>
-
-The Warforged is called **Warforged (Species)**, as Sogrom's Eberron dice already have a set called Warforged. They look different.
 
 ## Installing
 
