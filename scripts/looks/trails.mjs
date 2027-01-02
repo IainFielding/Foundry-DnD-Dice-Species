@@ -13,10 +13,9 @@
  * - `dull`     that slime has no spots of wet shine on it
  * - `kinds`    what's different for each of the set's kinds, by number, such as { 1: { colours: [...] } }, or null for none
  * - `also`     something else now and then, with how often
- * - `off`      that it only leaves one if a player turns it on
  */
 export const TRAILS = {
   lupin: { kind: "icon", icons: ["paw-print"], colours: ["4c5460", "98a4b4"], size: 0.55, every: 0.42, life: 6, strong: 0.85, walk: true },
   haranir: { kind: "icon", icons: ["monstera-leaf", "oak-leaf"], colours: ["1c9c90", "a850c0"], size: 0.55, every: 0.40, life: 6, strong: 0.85, spread: 0.45, glow: 0.35 },
-  forsaken: { kind: "slime", colours: ["3c7c10", "98d028"], size: 0.7, every: 0.32, life: 6, strong: 0.85, spread: 0.2, off: true }
+  forsaken: { kind: "slime", colours: ["3c7c10", "98d028"], size: 0.7, every: 0.32, life: 6, strong: 0.85, spread: 0.2 }
 };
